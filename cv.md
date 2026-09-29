@@ -20,7 +20,12 @@ Experienced C++ Lead/Senior Software Engineer with 10+ years of work experience.
 
 ### **Work Experience**
 
-#### **Teknavo** (September 2022 - Now)
+#### **NDA** (June 2025 - Present)
+*C++ Developer*
+- Stack: C++.
+- Developing trading software.
+
+#### **Teknavo** (September 2022 - June 2025)
 *Senior Software Engineer*
 - Stack: C++03, C++17, Google Test, Python, Docker.
 - Worked as a contractor for one of the oldest fintech companies in the world.
@@ -78,7 +83,8 @@ Experienced C++ Lead/Senior Software Engineer with 10+ years of work experience.
 ### **Additional Information**
 - **Languages**
   - Russian (Native)
-  - English (Upper Intermediate)
+  - English (Advanced)
+  - Greek (Intermediate)
 - **GitHub Profile**
   - [GitHub](https://github.com/mrfeod)
 - **Mentoring and Teaching**
